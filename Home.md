@@ -1,10 +1,1 @@
-Welcome to the test wiki!
-![IMG_5417](https://github.com/user-attachments/assets/5baffa3d-c047-4826-b87c-c724b9abba7d)
-![IMG_5416](https://github.com/user-attachments/assets/5bffb5b4-fa03-480d-8f58-a8803e718bea)
-![IMG_5415](https://github.com/user-attachments/assets/78f984d7-2e44-474e-8fa0-d9e880bc7a1d)
-![IMG_5414](https://github.com/user-attachments/assets/81094f30-764a-4e59-9614-d03cf8895781)
-![IMG_5413](https://github.com/user-attachments/assets/e0ecf0b6-2d3c-44ee-ac2e-1cbfb66a727e)
-![IMG_5412](https://github.com/user-attachments/assets/1c329e7b-5386-453c-8a33-b5c655bb3c72)
-![f597c3c596cde50bc6ebc149b8134cb7](https://github.com/user-attachments/assets/8ad021f4-a87a-4b75-836f-c05d3832766e)
-![IMG_5411](https://github.com/user-attachments/assets/20e0ded0-2f18-4c07-abf4-2eb8d29d7edb)
-![f5c94005f1d265e275306451dbf55bf4](https://github.com/user-attachments/assets/b3d7cf03-5b49-4664-84ff-2f043e840608)
+te s t
